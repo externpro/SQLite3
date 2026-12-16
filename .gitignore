@@ -1,8 +1,9 @@
 # ignore all subdirectories
 **/
 
-# track .devcontainer, .github directory, and contents
+# track .devcontainer, .externpro, .github directory, and contents
 !.devcontainer
+!.externpro
 !.github
 !.github/*
 
